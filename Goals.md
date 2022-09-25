@@ -32,4 +32,11 @@ It should be useful because gamedev is a place where the problem of shitcode is 
 This item will definitely help people who is just starting to work in gamedev and/or not aware of good coding practices, in particular patterns.
 * ...
 
+### Step ? - Separate Unity code from pure C# code
+For the foreseeable future, I plan to make two libraries:
+- For pure C# code
+- For C# code that will only be used in Unity (for example, customization), which will refer to the first
+
+### Step ? - Add russian language to wiki
+
 ### Step ??? - Make game based on this library that kill GTA 6 and where you can rob corovans
