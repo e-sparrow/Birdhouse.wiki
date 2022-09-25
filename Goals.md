@@ -10,11 +10,11 @@ It is very important to restructure the project for the convenience of its furth
 At the time of this writing (**25.09.2022**) in my mind it looks like this:
 Few common folders that contain a lot of subfolders with separated features. 
 That's folde* rs that will definitely be there:
-** Common - Extensions, Helpers, other predominantly static stuff
-** Customization - Tools that customize Unity editor and approves that's opportunities
-** Features - Prepared implementations of frequently encountered mechanics from games and not a games or just some interesting features that not so common and maybe occur only in this library
-** Mono (temporary thing) - code based on MonoBehaviour class or can be used with Unity only
-** Tools - Usually some lower level things like work with serialization and other usable things
+  * Common - Extensions, Helpers, other predominantly static stuff
+  * Customization - Tools that customize Unity editor and approves that's opportunities
+  * Features - Prepared implementations of frequently encountered mechanics from games and not a games or just some interesting features that not so common and maybe occur only in this library
+  * Mono (temporary thing) - code based on MonoBehaviour class or can be used with Unity only
+  * Tools - Usually some lower level things like work with serialization and other usable things
 
 * Clean unused or (and) useless code
 
