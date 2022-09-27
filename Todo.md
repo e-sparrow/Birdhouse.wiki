@@ -68,4 +68,4 @@ IEnumerator ExampleRoutine()
 ```
 
 ### Idea 2: Loadables
-...
+It's would be designed to preload objects. In particular that applies to Addressables and Bundles.
