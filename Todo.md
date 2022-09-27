@@ -98,4 +98,15 @@ All the presets are saving to separated scriptable objects. You can have few or 
 ***
 
 ### Idea 4: Drag'n'drop adapters
-...
+Sometimes happens when it's easier to use interface to store some value, because type of this value contain simple interface that used in a lot of other classes. For example, we have native Unity `Text`, `TMP_Text`, `TextMeshProUGUI` and in all that classes we usually need to just read and write text.
+
+In my mind implementation of this adapter should looks like:
+```csharp
+[SerializeField]
+private SerializedAdapter<IText> text;
+```
+where text is a simple custom interface contain just one field - `string Text` with get and set accessors. In this case, we can drag'n'drop in this field all the `MonoBehaviour`-inheritors these have adapters from this class to `IText `interface.
+
+Of course, we must to declare adapters for that classes. It won't be hard - you'll get simple abstract class which you'll must to inherit to use this logic in your custom interfaces and adapters. 
+
+In addition, you'll got several adapters 'from box', including adapters from above classes to `IText`.
