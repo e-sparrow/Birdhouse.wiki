@@ -67,5 +67,35 @@ IEnumerator ExampleRoutine()
 }
 ```
 
+***
+
 ### Idea 2: Loadables
-It's would be designed to preload objects. In particular that applies to Addressables and Bundles.
+It's would to be designed to preload objects. In particular that applies to Addressables and Bundles.
+
+***
+
+### Idea 3: Presets for serializable classes
+It's would to be usable when user writes some custom classes, values of that he wants to save and use in other classes. 
+
+In this case, user can replace the serializable class to scriptable object with same fields to just make few variations of that class and use it. But it's clamsy variant, because in this case user is forced to add new files to the assets hierarchy. 
+
+What he would do if this class is so big and varied? 
+
+What he would do if user has many similar classes?
+
+In this cases serializable presets should help to the user. 
+In my mind, in code implementation of this tool is so simple, like that:
+```csharp
+[SerializablePreset]
+[SerializeField]
+private CustomClass value;
+```
+
+Moreover, you can use it for standard classes and structures like ```string```s, ```int```egers and others.
+
+All the presets are saving to separated scriptable objects. You can have few or more that objects if you wanna export it anywhere. Scriptable object may contain several types of serializable classes.
+
+***
+
+### Idea 4: Drag'n'drop adapters
+...
