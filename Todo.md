@@ -110,3 +110,27 @@ where text is a simple custom interface contain just one field - `string Text` w
 Of course, we must to declare adapters for that classes. It won't be hard - you'll get simple abstract class which you'll must to inherit to use this logic in your custom interfaces and adapters. 
 
 In addition, you'll got several adapters 'from box', including adapters from above classes to `IText`.
+
+
+### Idea 5: Build configuration fields
+Sometimes developer should make several builds with other field values. It requires a some manual work for developer like:
+- Change field's value
+- Make a build
+- Repeat (maybe several times)
+
+Obviously it's not so handy. 
+
+But with this feature you can do that so simple, like:
+```csharp
+[BuildDependentField]
+[SerializeField]
+private int someValue;
+```
+
+After that, in inspector we can configure field values for all the project registered build versions (that can be configured in special editor window).
+
+#### Special editor window
+Moreover, here we can inspect all the build dependent fields and configure how much other build versions we will have, build here, configure build terminal arguments and other settings (including something low-level, maybe).
+
+In default case (in empty project), we have just 2 build versions: **Release** and **Development**
+We can't remove that versions, but we can add some other versions with custom settings, build dependent fields and names.
