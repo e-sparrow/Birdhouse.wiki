@@ -134,3 +134,15 @@ Moreover, here we can inspect all the build dependent fields and configure how m
 
 In default case (in empty project), we have just 2 build versions: **Release** and **Development**
 We can't remove that versions, but we can add some other versions with custom settings, build dependent fields and names.
+
+### Idea 6: Component builder system
+There is great scope for mine and client's creativity because Unity component system by itself allows a lot, but I have some ideas how to improve it.
+Sometimes we need something more abstract than specific like triggers or another things allow us not to code obvious thing again but just add component on any object.
+
+Here are ideas like that:
+* As stated above, triggers - things allow us to invoke just one method - 'Trigger()'. 
+Why are we need it? Reasons are always different. For example, animators use things like that, but we need to trigger it from code. We can just use 'AnimatorTrigger' and put some information like trigger's key name and directly animator in component fields then just invoke it from UnityEvent.
+* Timers. No reason to explain what timers are do.
+* We can use components to traverse some trees.
+* Navigation in project, scene management using some implicit logic from project like routers.
+* ...
