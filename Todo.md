@@ -146,3 +146,6 @@ Why are we need it? Reasons are always different. For example, animators use thi
 * We can use components to traverse some trees.
 * Navigation in project, scene management using some implicit logic from project like routers.
 * ...
+
+### Idea 7: Customizable router
+TODO: Explain
