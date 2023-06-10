@@ -149,3 +149,6 @@ Why are we need it? Reasons are always different. For example, animators use thi
 
 ### Idea 7: Customizable router
 TODO: Explain
+
+### Idea 8: CPU Slicing
+https://thegamedev.guru/unity-performance/cpu-slicing-secrets/
