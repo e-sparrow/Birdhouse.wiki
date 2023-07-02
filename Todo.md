@@ -152,3 +152,6 @@ TODO: Explain
 
 ### Idea 8: CPU Slicing
 https://thegamedev.guru/unity-performance/cpu-slicing-secrets/
+
+### Idea 9: Flexible inflection tool
+I planning to add extended package with this tool based on Cyriller (https://github.com/miyconst/Cyriller) with opportunity to flex it like overriding most of key methods and using your own settings, add some tags to format strings and a lot of other features.
