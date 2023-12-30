@@ -11,6 +11,9 @@ Features:
 7. Possibility to catch exceptions in the routines
 8. Fluent interface (for routines and native enumerators used to simple coroutines and new routines)
 9. A lot of additional yield instructions
+10. Directives system (like console solutions work)
+11. Serializable directive executions (remember invoked directives and their's order to execute them on start)
+12. String processors (for example tag system for linguistic solutions)
 
 Maybe:
 1. Routine duration prediction
